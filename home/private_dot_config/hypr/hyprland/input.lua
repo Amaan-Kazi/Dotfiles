@@ -10,9 +10,11 @@ hl.config {
     kb_options = '',
     kb_rules = '',
 
-    follow_mouse = 1,
+    numlock_by_default = true,
 
+    -- follow_mouse = 1,
     sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
+    accel_profile = 'flat',
 
     touchpad = {
       natural_scroll = true,
@@ -21,11 +23,11 @@ hl.config {
   },
 }
 
-hl.gesture {
-  fingers = 3,
-  direction = 'horizontal',
-  action = 'workspace',
-}
+-- hl.gesture {
+-- fingers = 3,
+-- direction = 'horizontal',
+-- action = 'workspace',
+-- }
 
 -- Example per-device config
 -- See https://wiki.hypr.land/configuring/core/devices/ for more
